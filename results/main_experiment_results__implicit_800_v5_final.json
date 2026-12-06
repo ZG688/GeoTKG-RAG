@@ -1,0 +1,93 @@
+{
+  "DeepSeek-V3": {
+    "B2_BM25": {
+      "Recall@1": 0.2842,
+      "Recall@5": 0.476,
+      "Recall@10": 0.5633,
+      "MRR": 0.3917,
+      "Precision@5": 0.109,
+      "Latency": 0.3991
+    },
+    "B3_Dense": {
+      "Recall@1": 0.4304,
+      "Recall@5": 0.6104,
+      "Recall@10": 0.6935,
+      "MRR": 0.5614,
+      "Precision@5": 0.137,
+      "Latency": 0.131
+    },
+    "B4_GraphRAG": {
+      "Recall@1": 0.0262,
+      "Recall@5": 0.0819,
+      "Recall@10": 0.125,
+      "MRR": 0.057,
+      "Precision@5": 0.018,
+      "Latency": 0.3555
+    },
+    "B11_HybridRRF": {
+      "Recall@1": 0.2858,
+      "Recall@5": 0.5771,
+      "Recall@10": 0.6727,
+      "MRR": 0.4415,
+      "Precision@5": 0.1302,
+      "Latency": 0.5687
+    },
+    "B5_GeoTKG_Index": {
+      "Recall@1": 0.4571,
+      "Recall@5": 0.675,
+      "Recall@10": 0.7958,
+      "MRR": 0.6202,
+      "Precision@5": 0.1577,
+      "Latency": 0.31
+    },
+    "B1_ZeroShot": {
+      "Recall@1": 0.5308,
+      "Recall@5": 0.8467,
+      "Recall@10": 0.8917,
+      "MRR": 0.7262,
+      "Precision@5": 0.214,
+      "Latency": 2.8351
+    },
+    "B6_ReAct": {
+      "Recall@1": 0.6327,
+      "Recall@5": 0.8712,
+      "Recall@10": 0.8894,
+      "MRR": 0.7997,
+      "Precision@5": 0.2178,
+      "Latency": 4.4824
+    },
+    "B7_DenseLLMRerank": {
+      "Recall@1": 0.6617,
+      "Recall@5": 0.8629,
+      "Recall@10": 0.8885,
+      "MRR": 0.8113,
+      "Precision@5": 0.2078,
+      "Latency": 1.4095
+    },
+    "B8_BM25LLMRerank": {
+      "Recall@1": 0.5988,
+      "Recall@5": 0.7502,
+      "Recall@10": 0.7633,
+      "MRR": 0.7236,
+      "Precision@5": 0.1768,
+      "Latency": 1.7184
+    },
+    "B9_StrongZeroShot": {
+      "Recall@1": 0.6187,
+      "Recall@5": 0.8929,
+      "Recall@10": 0.9279,
+      "MRR": 0.7988,
+      "Precision@5": 0.2238,
+      "Latency": 2.6624
+    },
+    "B10_GeoTKG_LLM": {
+      "Recall@1": 0.6669,
+      "Recall@5": 0.91,
+      "Recall@10": 0.9225,
+      "MRR": 0.8349,
+      "Precision@5": 0.226,
+      "Latency": 1.53
+    }
+  },
+  "_note": "v5_final: 11 baselines; B5/B10 = v5b (raw semantic fusion 0.1/0.9, intent boost off, LLM top-1 arbitration); other baselines = v2"
+}

@@ -1,0 +1,15 @@
+\begin{table}[t]
+\centering
+\caption{Multi-step task retrieval (N=175, all-hit = all GT tools in top-k).}
+\label{tab:multistep}
+\begin{tabular}{lcccc}
+\toprule
+Baseline & Any-R@5 & All-R@5 & All-R@10 & Partial-R@5 \\
+\midrule
+B3-Dense & 1.0000 & 0.4571 & 0.6171 & 0.7371 \\
+B5-GeoTKG-Index & 1.0000 & 0.6457 & 0.7829 & 0.8390 \\
+B7-DenseLLMRerank & 1.0000 & 0.7714 & 0.8286 & 0.8886 \\
+B10-GeoTKG-LLM & 0.9886 & 0.8571 & 0.8800 & 0.9257 \\
+\bottomrule
+\end{tabular}
+\end{table}

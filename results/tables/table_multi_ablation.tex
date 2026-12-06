@@ -1,0 +1,17 @@
+\begin{table}[t]
+\centering
+\caption{Ablation on multi-step tasks (n=175). McNemar test vs. Full.}
+\label{tab:multi_ablation}
+\small
+\begin{tabular}{lccccc}
+\toprule
+Config & R@1 & R@5 & nDCG@5 & MRR & McNemar $p$ \\
+\midrule
+Full & 0.4448 & 0.8095 & 0.7808 & 0.9405 & - \\
+w/o_QueryGraph & 0.1019 & 0.2333 & 0.1982 & 0.3117 & 2.33e-35 \\
+w/o_IntentBoost & 0.3029 & 0.5486 & 0.5146 & 0.7033 & 1.20e-14 \\
+w/o_TypeFilter & 0.4190 & 0.8095 & 0.7586 & 0.9110 & 3.91e-03 \\
+w/o_Structure & 0.4448 & 0.7857 & 0.7629 & 0.9359 & 1.00e+00 \\
+\bottomrule
+\end{tabular}
+\end{table}

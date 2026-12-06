@@ -1,0 +1,16 @@
+\begin{table}[t]
+\centering
+\caption{Effect of removing gsd_structure across task tiers (n=800).}
+\label{tab:structure_ablation}
+\small
+\begin{tabular}{lcccc}
+\toprule
+Tier & R@1 (w/ vs w/o) & R@5 (w/ vs w/o) & nDCG@5 (w/ vs w/o) & MRR (w/ vs w/o) \\
+\midrule
+Core & 0.2918 / 0.3672 & 0.7344 / 0.7639 & 0.5354 / 0.5811 & 0.4870 / 0.5351 \\
+Long-tail & 0.3375 / 0.3469 & 0.6719 / 0.6312 & 0.5108 / 0.4973 & 0.4733 / 0.4742 \\
+Multi-step & 0.4448 / 0.4448 & 0.8095 / 0.7857 & 0.7822 / 0.7629 & 0.9405 / 0.9359 \\
+Overall & 0.3435 / 0.3760 & 0.7258 / 0.7156 & 0.5795 / 0.5873 & 0.5807 / 0.5984 \\
+\bottomrule
+\end{tabular}
+\end{table}

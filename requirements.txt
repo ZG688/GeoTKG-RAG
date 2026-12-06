@@ -1,0 +1,20 @@
+# Core dependencies
+networkx>=3.0
+numpy>=1.24
+scipy>=1.10
+
+# Data processing
+tomli>=2.0.0          # TOML parsing for Python < 3.11
+
+# ML / retrieval
+scikit-learn>=1.2
+
+# Visualization
+matplotlib>=3.7
+
+# LLM API calls (optional; simulation mode is used when no API key is set)
+openai>=1.0
+
+# Vector embeddings (optional, for the BGE-M3 dense retrieval signal)
+# sentence-transformers>=2.2
+# torch>=2.0

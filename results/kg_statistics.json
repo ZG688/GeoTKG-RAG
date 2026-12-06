@@ -1,0 +1,25 @@
+{
+  "num_nodes": 2816,
+  "num_edges": 66640,
+  "node_types": {
+    "Tool": 604,
+    "Category": 6,
+    "Parameter": 2191,
+    "DataType": 15
+  },
+  "edge_types": {
+    "has_parameter": 2191,
+    "belongs_to_category": 604,
+    "depends_on": 61441,
+    "alternative_to": 118,
+    "has_data_type": 2286
+  },
+  "num_tools": 604,
+  "avg_degree": 208.47,
+  "max_degree": 809,
+  "min_degree": 1,
+  "avg_clustering_coefficient": 0.7759,
+  "diameter": 6,
+  "graph_density": 0.008407,
+  "avg_params_per_tool": 3.63
+}
