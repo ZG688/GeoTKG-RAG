@@ -17,11 +17,11 @@
       "Latency": 0.131
     },
     "B4_GraphRAG": {
-      "Recall@1": 0.0262,
-      "Recall@5": 0.0819,
-      "Recall@10": 0.125,
-      "MRR": 0.057,
-      "Precision@5": 0.018,
+      "Recall@1": 0.1648,
+      "Recall@5": 0.4006,
+      "Recall@10": 0.5242,
+      "MRR": 0.2951,
+      "Precision@5": 0.09,
       "Latency": 0.3555
     },
     "B11_HybridRRF": {
@@ -89,5 +89,5 @@
       "Latency": 1.53
     }
   },
-  "_note": "v5_final: 11 baselines; B5/B10 = v5b (raw semantic fusion 0.1/0.9, intent boost off, LLM top-1 arbitration); other baselines = v2"
+  "_note": "v5_final: 11 baselines; B5/B10 = v5b (raw semantic fusion 0.1/0.9, intent boost off, LLM top-1 arbitration); B4_GraphRAG = fixed rerun; other baselines = v2"
 }
